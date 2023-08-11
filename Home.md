@@ -5,7 +5,7 @@ Järjestelmädokumenttien tarkoitus on kertoa toiselle ammattilaiselle, miten j�
 
 | Asetus | Arvo |
 |---|---|
-RAM | 4 GB |
+RAM | 4 GB
 FDD | 60 GB
 CPU CORE | 4
 
