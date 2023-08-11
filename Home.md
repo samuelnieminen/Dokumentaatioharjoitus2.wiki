@@ -9,4 +9,11 @@ RAM | 4 GB |
 FDD | 60 GB
 CPU CORE | 4
 
+```powershell
+$Tiedosto = "C:\Users\ADM\Documents\newusers.csv
+$Uudetkäyttäjät = Get-ADUser - filter *
+
+```
+
+
 
